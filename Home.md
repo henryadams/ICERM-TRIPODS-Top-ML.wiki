@@ -2,6 +2,8 @@
 
 This tutorial accompanies the TRIPODS Summer Bootcamp: Topology and Machine Learning, https://icerm.brown.edu/tripods/tri18-2-tml/
 
+If you code up a cool related example, please let us know and we may add it to this repository!
+
 ## Python
 
 ## Persistent homology
