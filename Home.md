@@ -6,6 +6,10 @@ If you code up a cool related example, please let us know and we may add it to t
 
 ## Python
 
+The code in this repository is written in python. 
+
+Installing and running new code is annoying, especially if it is in a language that is unfamiliar to you (perhaps python). Nevertheless, we believe that it is extremely important for all practitioners of machine learning to have some exposure to python. For this reason, the time you spend getting python running on the machine is time well spent, even though this can feel like a frustrating investment of time.
+
 ## Persistent homology
 
 ## Machine learning
