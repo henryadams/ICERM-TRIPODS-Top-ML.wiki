@@ -1,3 +1,34 @@
-Welcome to the ICERM-TRIPODS-Top-ML wiki!
+## Introduction
 
-This code accompanies the TRIPODS Summer Bootcamp: Topology and Machine Learning, https://icerm.brown.edu/tripods/tri18-2-tml/
+This tutorial accompanies the TRIPODS Summer Bootcamp: Topology and Machine Learning, https://icerm.brown.edu/tripods/tri18-2-tml/
+
+## Python
+
+## Persistent homology
+
+## Machine learning
+
+## Topological feature vectors
+
+## Bibliography
+
+M. A. Armstrong. _Basic Topology_. Springer, New York, Berlin, 1983.
+
+G. Carlson, T. Ishkhanov, V. de Silva, and A. Zomorodian. On the local behavior of spaces of natural images. _Int. J. Computer Vision_, 76:1-12, 2008.
+
+F. Chazal, V. de Silva, and S. Oudot. Persistence stability for geometric complexes. _Geometriae Dedicata_,
+pages 1-22, 2013.
+
+H. Edelsbrunner and J. Harer. _Computational Topology: An Introduction_. American Mathematical Society, Providence, 2010.
+
+H. Edelsbrunner, D. Letscher, and A. Zomorodian. Topological persistence and simplification. _Discrete Comput. Geom._, 28:511-533, 2002.
+
+A. Hatcher. _Algebraic Topology_. Cambridge University Press, Cambridge, 2002.
+
+S. Martin and J. P. Watson. Non-manifold surface reconstruction from high-dimensional point cloud data. _Computational Geometry_, 44:427-441, 2011.
+
+S. Martin, A. Thompson, E. A. Coutsias, and J. P. Watson. Topology of cyclo-octane energy landscape. _Journal of Chemical Physics_, 132: 234115, 2010.
+
+A. Zomorodian. _Advances in Applied and Computational Topology_. American Mathematical Society, 2012.
+
+A. Zomorodian and G. Carlsson. Computing persistent homology. _Discrete Comput. Geom_., 33:249-274, 2005.
